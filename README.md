@@ -147,6 +147,7 @@ Guess colors or hexadecimal codes.
 - **[Hexcodle](https://hexcodle.com/)** — Guess the daily hexadecimal color code from color feedback. _(Daily)_
 - **[Colordle](https://colordle.com/)** — Use color hints to identify the daily target shade. _(Daily)_
 - **[Colorfle](https://colorfle.app/)** — A color-mixing guessing game with repeat-play puzzles. _(Unlimited)_
+- **[Play Color by Number](https://playcolorbynumber.com/)** — Complete a daily pixel or smooth vector color-by-number painting in the browser across 66 palettes. _(Daily & Unlimited)_
 
 ## Wordle in Other Languages
 
