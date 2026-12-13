@@ -118,6 +118,7 @@ Identify songs and artists from audio or other clues.
 Guess video games, characters, and franchises.
 
 - **[Gamedle](https://www.gamedle.wtf/)** — Identify video games from covers, characters, and other clues. _(Daily)_
+- **[GTA6dle](https://gta6dle.app/)** — A daily six-clue GTA crossword: place letter tiles from a rack instead of typing, with a 108-card deck to collect. _(Daily)_
 - **[GuessThe.Game](https://guessthe.game/)** — Identify a mystery video game as screenshots are revealed. _(Daily)_
 - **[LoLdle](https://loldle.net/)** — Guess League of Legends champions through several daily game modes. _(Daily)_
 - **[Pokédle](https://pokedle.net/)** — Use Pokémon traits and other hints to identify the daily answer. _(Daily)_
