@@ -139,6 +139,7 @@ Solve hidden equations and number challenges.
 - **[Numberle](https://numberle.org/)** — Solve a hidden mathematical equation in six tries. _(Daily)_
 - **[Summle](https://summle.net/)** — Combine numbers and operations to reach the target total. _(Daily)_
 - **[Countle](https://www.countle.org/)** — A browser-based daily numbers and arithmetic challenge. _(Daily)_
+- **[Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz)** — Compare five daily pairs of matcha, Japanese teas, bottled drinks, and coffee to estimate which serving has more caffeine. _(Daily)_
 
 ## Colors
 

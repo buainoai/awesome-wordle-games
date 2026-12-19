@@ -818,6 +818,17 @@
         "daily"
       ],
       "language": "en"
+    },
+    {
+      "id": "daily-caffeine-higher-or-lower",
+      "name": "Daily Caffeine Higher or Lower",
+      "url": "https://www.prefecturestea.com/daily-caffeine-quiz",
+      "category": "math",
+      "description": "Compare five daily pairs of matcha, Japanese teas, bottled drinks, and coffee to estimate which serving has more caffeine.",
+      "modes": [
+        "daily"
+      ],
+      "language": "en"
     }
   ]
 }
