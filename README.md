@@ -166,6 +166,7 @@ Adjacent word puzzles for people who enjoy the daily Wordle habit.
 - **[Wordiply](https://www.theguardian.com/games/wordiply)** — Build long words containing a given letter sequence. _(Daily)_
 - **[Connections](https://www.nytimes.com/games/connections)** — Group sixteen words into four hidden categories. _(Daily)_
 - **[Strands](https://www.nytimes.com/games/strands)** — Find themed words and a spangram hidden in a grid. _(Daily)_
+- **[WordJump](https://wordjump.fun/)** — Change one letter at a time to climb from a start word to a target word in a daily word ladder. _(Daily · Unlimited)_
 
 ## About This List
 

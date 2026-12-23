@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-23",
   "categories": [
     {
       "id": "classic",
@@ -816,6 +816,18 @@
       "description": "Find themed words and a spangram hidden in a grid.",
       "modes": [
         "daily"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "wordjump",
+      "name": "WordJump",
+      "url": "https://wordjump.fun/",
+      "category": "related",
+      "description": "Change one letter at a time to climb from a start word to a target word in a daily word ladder.",
+      "modes": [
+        "daily",
+        "unlimited"
       ],
       "language": "en"
     }
