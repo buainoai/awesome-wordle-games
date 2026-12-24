@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-24",
   "categories": [
     {
       "id": "classic",
@@ -816,6 +816,18 @@
       "description": "Find themed words and a spangram hidden in a grid.",
       "modes": [
         "daily"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "trionine",
+      "name": "TrioNine",
+      "url": "https://trionine.day/",
+      "category": "related",
+      "description": "Group nine words into three connected sets of three in a daily browser word puzzle.",
+      "modes": [
+        "daily",
+        "unlimited"
       ],
       "language": "en"
     }
